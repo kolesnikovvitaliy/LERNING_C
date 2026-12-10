@@ -1,0 +1,167 @@
+Reading symbols from ./test...done.
+1	#include <iostream>
+2	
+3	int
+4	main()
+5	{
+6	    std::cout << "Hello World, Ferst programm at C++ !!! " << std::endl;
+7	}
+Breakpoint 1 at 0x401176: file test.cpp, line 6.
+Starting program: /home/localadmin/Desktops/Desktop1/LERNING/LERNING_C/tasks_from_stepik/c++/1/test 
+
+Breakpoint 1, main () at test.cpp:6
+6	    std::cout << "Hello World, Ferst programm at C++ !!! " << std::endl;
+0x7fffffffdde0:	0x00000000004011f0	0x00007ffff7ae709b
+0x7fffffffddf0:	0xffffffffffffff90	0x00007fffffffdec8
+0x7fffffffde00:	0x00000001f7edc9e0	0x0000000000401172
+0x7fffffffde10:	0x0000000000000000	0x746d4f52a145241f
+0x7fffffffde20:	0x0000000000401090	0x00007fffffffdec0
+0x7fffffffde30:	0x0000000000000000	0x0000000000000000
+0x7fffffffde40:	0x8b92b02d3945241f	0x8b92a08e6203241f
+0x7fffffffde50:	0x0000000000000000	0x0000000000000000
+0x7fffffffde60:	0x0000000000000000	0x00007fffffffded8
+0x7fffffffde70:	0x00007ffff7ffe190	0x00007ffff7fe4486
+0x7fffffffde80:	0x0000000000000000	0x0000000000000000
+0x7fffffffde90:	0x0000000000401090	0x00007fffffffdec0
+0x7fffffffdea0:	0x0000000000000000	0x00000000004010ba
+0x7fffffffdeb0:	0x00007fffffffdeb8	0x000000000000001c
+0x7fffffffdec0:	0x0000000000000001	0x00007fffffffe249
+0x7fffffffded0:	0x0000000000000000	0x00007fffffffe29b
+0x7fffffffdde0:	0x004011f0	0x00000000	0xf7ae709b	0x00007fff
+0x7fffffffddf0:	0xffffff90	0xffffffff	0xffffdec8	0x00007fff
+0x7fffffffde00:	0xf7edc9e0	0x00000001	0x00401172	0x00000000
+0x7fffffffde10:	0x00000000	0x00000000	0xa145241f	0x746d4f52
+0x7fffffffde20:	0x00401090	0x00000000	0xffffdec0	0x00007fff
+0x7fffffffde30:	0x00000000	0x00000000	0x00000000	0x00000000
+0x7fffffffde40:	0x3945241f	0x8b92b02d	0x6203241f	0x8b92a08e
+0x7fffffffde50:	0x00000000	0x00000000	0x00000000	0x00000000
+0x7fffffffdde0:	U"\x4011f0"
+0x7fffffffdde8:	U"\xf7ae709b翿\xffffff90\xffffffff\xffffdec8翿\xf7edc9e0\001\x401172"
+0x7fffffffde10:	U""
+0x7fffffffde14:	U""
+0x7fffffffde18:	U"\xa145241f\x746d4f52\x401090"
+0x7fffffffde28:	U"\xffffdec0翿"
+0x7fffffffde34:	U""
+0x7fffffffde38:	U""
+0x7fffffffde3c:	U""
+0x7fffffffde40:	U"\x3945241f\x8b92b02d\x6203241f\x8b92a08e"
+0x7fffffffde54:	U""
+0x7fffffffde58:	U""
+0x7fffffffde5c:	U""
+0x7fffffffde60:	U""
+0x7fffffffde64:	U""
+0x7fffffffde68:	U"\xffffded8翿\xf7ffe190翿\xf7fe4486翿"
+0x7fffffffde84:	U""
+0x7fffffffde88:	U""
+0x7fffffffde8c:	U""
+0x7fffffffde90:	U"\x401090"
+0x7fffffffde98:	U"\xffffdec0翿"
+0x7fffffffdea4:	U""
+0x7fffffffdea8:	U"\x4010ba"
+0x7fffffffdeb0:	U"\xffffdeb8翿\034"
+0x7fffffffdec0:	U"\001"
+0x7fffffffdec8:	U"\xffffe249翿"
+0x7fffffffded4:	U""
+0x7fffffffded8:	U"\xffffe29b翿\xffffe2ab翿\xffffe2f9翿\xffffe304翿\xffffe317翿\xffffe329翿\xffffe349翿\xffffe373翿\xffffe37d翿\xffffe3a2翿\xffffe3d1翿\xffffe403翿\xffffe423翿\xffffe437翿\xffffe44a翿\xffffe466翿\xffffe484翿\xffffe493翿\xffffe4e4翿\xffffe4f7翿\xffffe50f翿\xffffe528翿\xffffe53d翿\xffffe54a翿\xffffe57e翿\xffffe58d翿\xffffe5b5翿\xffffe5c2翿\xffffe5cb翿\xffffe5e1翿\xffffe606翿\xffffe617翿\xffffebf9翿\xffffec11翿\xffffec2c翿\xffffec38翿\xffffec4c翿\xffffec5f翿\xffffec87翿\xffffeca8翿\xffffecb5翿\xffffecc1翿\xffffecd8翿\xffffecef翿\xffffecfa翿\xffffed0a翿\xffffed19翿\xffffed24翿\xffffed2c翿\xffffed4e翿\xffffed59翿\xffffed6a翿\xffffedc4翿\xffffedd7翿\xffffedfd翿\xffffee1c翿\xffffee37翿\xffffee5a翿\xffffeed0翿\xffffeeec翿\xffffef4a翿\xffffef98翿"
+0x7fffffffe0cc:	U""
+0x7fffffffe0d0:	U"!"
+0x7fffffffe0d8:	U"\xf7fd3000翿3"
+0x7fffffffe0e8:	U"֠"
+rax            0x401172            4198770
+rbx            0x0                 0
+rcx            0xa0                160
+rdx            0x7fffffffded8      140737488346840
+rsi            0x7fffffffdec8      140737488346824
+rdi            0x1                 1
+rbp            0x7fffffffdde0      0x7fffffffdde0
+rsp            0x7fffffffdde0      0x7fffffffdde0
+r8             0x7ffff7c7fd80      140737350466944
+r9             0x0                 0
+r10            0x0                 0
+r11            0x7ffff7afd260      140737348883040
+r12            0x401090            4198544
+r13            0x7fffffffdec0      140737488346816
+r14            0x0                 0
+r15            0x0                 0
+rip            0x401176            0x401176 <main()+4>
+eflags         0x246               [ PF ZF IF ]
+cs             0x33                51
+ss             0x2b                43
+ds             0x0                 0
+es             0x0                 0
+fs             0x0                 0
+gs             0x0                 0
+0x7fffffffdde0:	U"\x4011f0"
+0x7fffffffdde8:	U"\xf7ae709b翿\xffffff90\xffffffff\xffffdec8翿\xf7edc9e0\001\x401172"
+0x7fffffffde10:	U""
+0x7fffffffde14:	U""
+0x7fffffffde18:	U"\xa145241f\x746d4f52\x401090"
+0x7fffffffde28:	U"\xffffdec0翿"
+0x7fffffffde34:	U""
+0x7fffffffde38:	U""
+0x7fffffffde3c:	U""
+0x7fffffffde40:	U"\x3945241f\x8b92b02d\x6203241f\x8b92a08e"
+0x7fffffffde54:	U""
+0x7fffffffde58:	U""
+0x7fffffffde5c:	U""
+0x7fffffffde60:	U""
+0x7fffffffde64:	U""
+0x7fffffffde68:	U"\xffffded8翿\xf7ffe190翿\xf7fe4486翿"
+0x7fffffffde84:	U""
+0x7fffffffde88:	U""
+0x7fffffffde8c:	U""
+0x7fffffffde90:	U"\x401090"
+0x7fffffffde98:	U"\xffffdec0翿"
+0x7fffffffdea4:	U""
+0x7fffffffdea8:	U"\x4010ba"
+0x7fffffffdeb0:	U"\xffffdeb8翿\034"
+0x7fffffffdec0:	U"\001"
+0x7fffffffdec8:	U"\xffffe249翿"
+0x7fffffffded4:	U""
+0x7fffffffded8:	U"\xffffe29b翿\xffffe2ab翿\xffffe2f9翿\xffffe304翿\xffffe317翿\xffffe329翿\xffffe349翿\xffffe373翿\xffffe37d翿\xffffe3a2翿\xffffe3d1翿\xffffe403翿\xffffe423翿\xffffe437翿\xffffe44a翿\xffffe466翿\xffffe484翿\xffffe493翿\xffffe4e4翿\xffffe4f7翿\xffffe50f翿\xffffe528翿\xffffe53d翿\xffffe54a翿\xffffe57e翿\xffffe58d翿\xffffe5b5翿\xffffe5c2翿\xffffe5cb翿\xffffe5e1翿\xffffe606翿\xffffe617翿\xffffebf9翿\xffffec11翿\xffffec2c翿\xffffec38翿\xffffec4c翿\xffffec5f翿\xffffec87翿\xffffeca8翿\xffffecb5翿\xffffecc1翿\xffffecd8翿\xffffecef翿\xffffecfa翿\xffffed0a翿\xffffed19翿\xffffed24翿\xffffed2c翿\xffffed4e翿\xffffed59翿\xffffed6a翿\xffffedc4翿\xffffedd7翿\xffffedfd翿\xffffee1c翿\xffffee37翿\xffffee5a翿\xffffeed0翿\xffffeeec翿\xffffef4a翿\xffffef98翿"
+0x7fffffffe0cc:	U""
+0x7fffffffe0d0:	U"!"
+0x7fffffffe0d8:	U"\xf7fd3000翿3"
+0x7fffffffe0e8:	U"֠"
+0x7fffffffdde0:	U"\x4011f0"
+0x7fffffffdde8:	U"\xf7ae709b翿\xffffff90\xffffffff\xffffdec8翿\xf7edc9e0\001\x401172"
+0x7fffffffde10:	U""
+0x7fffffffde14:	U""
+0x7fffffffde18:	U"\xa145241f\x746d4f52\x401090"
+0x7fffffffde28:	U"\xffffdec0翿"
+0x7fffffffde34:	U""
+0x7fffffffde38:	U""
+0x7fffffffde3c:	U""
+0x7fffffffde40:	U"\x3945241f\x8b92b02d\x6203241f\x8b92a08e"
+0x7fffffffde54:	U""
+0x7fffffffde58:	U""
+0x7fffffffde5c:	U""
+0x7fffffffde60:	U""
+0x7fffffffde64:	U""
+0x7fffffffde68:	U"\xffffded8翿\xf7ffe190翿\xf7fe4486翿"
+0x7fffffffde84:	U""
+0x7fffffffde88:	U""
+0x7fffffffde8c:	U""
+0x7fffffffde90:	U"\x401090"
+0x7fffffffde98:	U"\xffffdec0翿"
+0x7fffffffdea4:	U""
+0x7fffffffdea8:	U"\x4010ba"
+0x7fffffffdeb0:	U"\xffffdeb8翿\034"
+0x7fffffffdec0:	U"\001"
+0x7fffffffdec8:	U"\xffffe249翿"
+0x7fffffffded4:	U""
+0x7fffffffded8:	U"\xffffe29b翿\xffffe2ab翿\xffffe2f9翿\xffffe304翿\xffffe317翿\xffffe329翿\xffffe349翿\xffffe373翿\xffffe37d翿\xffffe3a2翿\xffffe3d1翿\xffffe403翿\xffffe423翿\xffffe437翿\xffffe44a翿\xffffe466翿\xffffe484翿\xffffe493翿\xffffe4e4翿\xffffe4f7翿\xffffe50f翿\xffffe528翿\xffffe53d翿\xffffe54a翿\xffffe57e翿\xffffe58d翿\xffffe5b5翿\xffffe5c2翿\xffffe5cb翿\xffffe5e1翿\xffffe606翿\xffffe617翿\xffffebf9翿\xffffec11翿\xffffec2c翿\xffffec38翿\xffffec4c翿\xffffec5f翿\xffffec87翿\xffffeca8翿\xffffecb5翿\xffffecc1翿\xffffecd8翿\xffffecef翿\xffffecfa翿\xffffed0a翿\xffffed19翿\xffffed24翿\xffffed2c翿\xffffed4e翿\xffffed59翿\xffffed6a翿\xffffedc4翿\xffffedd7翿\xffffedfd翿\xffffee1c翿\xffffee37翿\xffffee5a翿\xffffeed0翿\xffffeeec翿\xffffef4a翿\xffffef98翿"
+0x7fffffffe0cc:	U""
+0x7fffffffe0d0:	U"!"
+0x7fffffffe0d8:	U"\xf7fd3000翿3"
+0x7fffffffe0e8:	U"֠"
+0x7fffffffdde0:	0x004011f0	0x00000000	0xf7ae709b	0x00007fff
+0x7fffffffddf0:	0xffffff90	0xffffffff	0xffffdec8	0x00007fff
+0x7fffffffde00:	0xf7edc9e0	0x00000001	0x00401172	0x00000000
+0x7fffffffde10:	0x00000000	0x00000000	0xa145241f	0x746d4f52
+0x7fffffffde20:	0x00401090	0x00000000	0xffffdec0	0x00007fff
+0x7fffffffde30:	0x00000000	0x00000000	0x00000000	0x00000000
+0x7fffffffde40:	0x3945241f	0x8b92b02d	0x6203241f	0x8b92a08e
+0x7fffffffde50:	0x00000000	0x00000000	0x00000000	0x00000000
+No arguments.
+Undefined info command: "argc".  Try "help info".
